@@ -1,4 +1,4 @@
-# 🏛️ ICT - PATHAdd Engine v1.0
+# 🏛️ ICT - PATHAdd v1.0
 > **Official System Infrastructure Tool - Instituição Clubesiano Tecnológico**
 
 O **PATHAdd Engine** é a solução oficial de gerenciamento de variáveis de ambiente da **ICT**. Desenvolvido para garantir a integridade e a automação dos sistemas computacionais da nossa Micronação, este interpretador utiliza a linguagem proprietária `.pa` para expansão segura de caminhos do sistema Windows.
